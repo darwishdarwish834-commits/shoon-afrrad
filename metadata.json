@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة القوة البشرية – اللواء 43 عمالقة",
+  "description": "نظام متكامل لإدارة شؤون الأفراد، التحضير اليومي، الإجازات، وجداول الواجبات العسكرية للواء 43 عمالقة، يعمل بالكامل بدون اتصال بالإنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
